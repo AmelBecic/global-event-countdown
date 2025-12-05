@@ -1,0 +1,152 @@
+.wp-block-event-countdown-global-event-countdown {
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    .countdown-wrapper {
+        text-align: center;
+        width: 100%;
+    }
+
+    .event-title {
+        font-size: 2em; 
+        color: inherit; 
+        margin: 0 0 10px 0;
+    }
+
+    .timer-display {
+        font-size: 3em;
+        color: inherit; 
+        font-weight: 700;
+        margin: 15px 0;
+        font-family: monospace;
+    }
+
+    &.is-status-complete {
+        background: #d4edda; 
+        color: #155724;
+        border-radius: inherit; 
+    }
+
+    /* --- FORM STYLES --- */
+    .block-form-section {
+        border-top: 1px solid currentColor;
+        padding-top: 20px;
+        max-width: 400px;
+        margin: 0 auto;
+        width: 100%;
+        opacity: 0.9;
+
+        .signup-form-wrapper {
+            h3 {
+                margin-bottom: 15px;
+                color: inherit;
+                text-align: center;
+            }
+
+            /* NEW: Spots Left Styles */
+            .spots-left-message {
+                text-align: center;
+                margin-bottom: 15px;
+                font-weight: 600;
+                color: #555;
+                font-size: 0.9em;
+                background: #f0f0f0;
+                padding: 5px 10px;
+                border-radius: 20px;
+                display: inline-block;
+                width: 100%;
+                box-sizing: border-box;
+
+                /* Urgent State */
+                &.is-low-stock {
+                    color: #d63638;
+                    background: #fbeaea;
+                    border: 1px solid #d63638;
+                }
+            }
+
+            .form-group {
+                margin-bottom: 12px;
+
+                /* FIX: Target ONLY text-based inputs for full width */
+                input[type="text"],
+                input[type="email"],
+                input[type="tel"] {
+                    width: 100%;
+                    padding: 10px;
+                    border: 1px solid #ddd;
+                    border-radius: 4px;
+                    font-size: 16px;
+                    box-sizing: border-box; 
+                }
+            }
+
+            /* FIX: Specific Styles for Checkbox Group */
+            .checkbox-group {
+                display: flex;
+                align-items: flex-start; 
+                gap: 10px;
+                margin-bottom: 15px;
+                
+                input[type="checkbox"] {
+                    width: auto !important; 
+                    margin-top: 4px; 
+                    flex-shrink: 0; 
+                    transform: scale(1.2); 
+                }
+
+                label {
+                    font-size: 0.9em;
+                    line-height: 1.4;
+                    margin: 0;
+                    text-align: left;
+                    color: inherit;
+                    flex: 1; 
+                }
+            }
+
+            .submit-btn {
+                width: 100%;
+                padding: 12px;
+                background-color: #2271b1;
+                color: white;
+                border: none;
+                border-radius: 4px;
+                cursor: pointer;
+                font-weight: 600;
+                font-size: 16px;
+                transition: opacity 0.2s ease;
+
+                &:hover { opacity: 0.9; }
+                &.is-loading { opacity: 0.6; cursor: wait; pointer-events: none; }
+            }
+        }
+        
+        /* Messages */
+        .signup-form-success,
+        .sold-out-message,
+        .welcome-back-message {
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 10px;
+            text-align: center;
+            color: #333; 
+        }
+
+        .signup-form-success { background: #d4edda; color: #155724; }
+        
+        .sold-out-message {
+            background-color: #fff8f8;
+            border: 2px dashed #dc3232;
+            color: #dc3232;
+        }
+
+        .welcome-back-message {
+            background-color: #e7f5ff;
+            border: 2px solid #74c0fc;
+            color: #1c7ed6;
+        }
+    }
+}

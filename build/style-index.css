@@ -1,0 +1,160 @@
+/*!***************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/style.scss ***!
+  \***************************************************************************************************************************************************************************************************************************************/
+.wp-block-event-countdown-global-event-countdown {
+  /* REMOVED: background, padding, box-shadow, text-align.
+     These are now handled by the Gutenberg Sidebar settings!
+  */
+  /* Layout */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  /* FIX: Ensure the Countdown section is centered to match the form */
+}
+.wp-block-event-countdown-global-event-countdown .countdown-wrapper {
+  text-align: center;
+  width: 100%;
+}
+.wp-block-event-countdown-global-event-countdown {
+  /* Ensure text color set in sidebar applies to children */
+}
+.wp-block-event-countdown-global-event-countdown .event-title {
+  font-size: 2em;
+  color: inherit;
+  margin: 0 0 10px 0;
+}
+.wp-block-event-countdown-global-event-countdown .timer-display {
+  font-size: 3em;
+  color: inherit;
+  font-weight: 700;
+  margin: 15px 0;
+  font-family: monospace;
+}
+.wp-block-event-countdown-global-event-countdown.is-status-complete {
+  background: #d4edda;
+  color: #155724;
+  border-radius: inherit;
+}
+.wp-block-event-countdown-global-event-countdown {
+  /* --- FORM STYLES --- */
+}
+.wp-block-event-countdown-global-event-countdown .block-form-section {
+  border-top: 1px solid currentColor;
+  padding-top: 20px;
+  max-width: 400px;
+  margin: 0 auto;
+  width: 100%;
+  opacity: 0.9;
+}
+.wp-block-event-countdown-global-event-countdown .block-form-section .signup-form-wrapper h3 {
+  margin-bottom: 15px;
+  color: inherit;
+  text-align: center;
+}
+.wp-block-event-countdown-global-event-countdown .block-form-section .signup-form-wrapper {
+  /* NEW: Spots Left Styles */
+}
+.wp-block-event-countdown-global-event-countdown .block-form-section .signup-form-wrapper .spots-left-message {
+  text-align: center;
+  margin-bottom: 15px;
+  font-weight: 600;
+  color: #555;
+  font-size: 0.9em;
+  background: #f0f0f0;
+  padding: 5px 10px;
+  border-radius: 20px;
+  display: inline-block;
+  width: 100%;
+  box-sizing: border-box;
+  /* Urgent State */
+}
+.wp-block-event-countdown-global-event-countdown .block-form-section .signup-form-wrapper .spots-left-message.is-low-stock {
+  color: #d63638;
+  background: #fbeaea;
+  border: 1px solid #d63638;
+}
+.wp-block-event-countdown-global-event-countdown .block-form-section .signup-form-wrapper .form-group {
+  margin-bottom: 12px;
+  /* FIX: Target ONLY text-based inputs for full width */
+}
+.wp-block-event-countdown-global-event-countdown .block-form-section .signup-form-wrapper .form-group input[type=text],
+.wp-block-event-countdown-global-event-countdown .block-form-section .signup-form-wrapper .form-group input[type=email],
+.wp-block-event-countdown-global-event-countdown .block-form-section .signup-form-wrapper .form-group input[type=tel] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+.wp-block-event-countdown-global-event-countdown .block-form-section .signup-form-wrapper {
+  /* FIX: Specific Styles for Checkbox Group */
+}
+.wp-block-event-countdown-global-event-countdown .block-form-section .signup-form-wrapper .checkbox-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+.wp-block-event-countdown-global-event-countdown .block-form-section .signup-form-wrapper .checkbox-group input[type=checkbox] {
+  width: auto !important;
+  margin-top: 4px;
+  flex-shrink: 0;
+  transform: scale(1.2);
+}
+.wp-block-event-countdown-global-event-countdown .block-form-section .signup-form-wrapper .checkbox-group label {
+  font-size: 0.9em;
+  line-height: 1.4;
+  margin: 0;
+  text-align: left;
+  color: inherit;
+  flex: 1;
+}
+.wp-block-event-countdown-global-event-countdown .block-form-section .signup-form-wrapper .submit-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #2271b1;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  transition: opacity 0.2s ease;
+}
+.wp-block-event-countdown-global-event-countdown .block-form-section .signup-form-wrapper .submit-btn:hover {
+  opacity: 0.9;
+}
+.wp-block-event-countdown-global-event-countdown .block-form-section .signup-form-wrapper .submit-btn.is-loading {
+  opacity: 0.6;
+  cursor: wait;
+  pointer-events: none;
+}
+.wp-block-event-countdown-global-event-countdown .block-form-section {
+  /* Messages */
+}
+.wp-block-event-countdown-global-event-countdown .block-form-section .signup-form-success,
+.wp-block-event-countdown-global-event-countdown .block-form-section .sold-out-message,
+.wp-block-event-countdown-global-event-countdown .block-form-section .welcome-back-message {
+  padding: 15px;
+  border-radius: 6px;
+  margin-top: 10px;
+  text-align: center;
+  color: #333;
+}
+.wp-block-event-countdown-global-event-countdown .block-form-section .signup-form-success {
+  background: #d4edda;
+  color: #155724;
+}
+.wp-block-event-countdown-global-event-countdown .block-form-section .sold-out-message {
+  background-color: #fff8f8;
+  border: 2px dashed #dc3232;
+  color: #dc3232;
+}
+.wp-block-event-countdown-global-event-countdown .block-form-section .welcome-back-message {
+  background-color: #e7f5ff;
+  border: 2px solid #74c0fc;
+  color: #1c7ed6;
+}
+
+/*# sourceMappingURL=style-index.css.map*/

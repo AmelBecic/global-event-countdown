@@ -1,0 +1,109 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "event-countdown/global-event-countdown",
+  "version": "0.1.0",
+  "title": "Global Event Countdown",
+  "category": "widgets",
+  "icon": "clock",
+  "description": "Displays a live countdown to a global event date.",
+  "textdomain": "global-event-countdown",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js",
+  "keywords": [
+    "countdown",
+    "timer",
+    "global",
+    "event"
+  ],
+  "attributes": {
+    "eventTitle": {
+      "type": "string",
+      "default": "New Product Launch"
+    },
+    "eventDate": {
+      "type": "string",
+      "default": ""
+    },
+    "displayStatus": {
+      "type": "string",
+      "default": "pending"
+    },
+    "countdownTime": {
+      "type": "string",
+      "default": "00:00:00:00"
+    },
+    "showForm": {
+      "type": "boolean",
+      "default": true
+    },
+    "maxAttendees": {
+      "type": "number",
+      "default": 0
+    },
+    "showPhone": {
+      "type": "boolean",
+      "default": false
+    },
+    "showTerms": {
+      "type": "boolean",
+      "default": false
+    },
+    "emailSubject": {
+      "type": "string",
+      "default": "You're on the list!"
+    },
+    "emailMessage": {
+      "type": "string",
+      "default": "Thanks for joining the waitlist for our upcoming event! We will notify you soon."
+    },
+    "includeQrCode": {
+      "type": "boolean",
+      "default": true
+    },
+    "eventStartedMessage": {
+      "type": "string",
+      "default": "Event Started!"
+    },
+    "requirePhone": {
+      "type": "boolean",
+      "default": false
+    },
+    "successMessage": {
+      "type": "string",
+      "default": "You are on the list!"
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "color": {
+      "text": true,
+      "background": true,
+      "gradients": true,
+      "link": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "fontStyle": true,
+      "fontWeight": true,
+      "letterSpacing": true,
+      "textDecoration": true,
+      "textTransform": true
+    },
+    "border": {
+      "color": true,
+      "radius": true,
+      "style": true,
+      "width": true
+    },
+    "spacing": {
+      "padding": true,
+      "margin": true,
+      "blockGap": true
+    }
+  }
+}
