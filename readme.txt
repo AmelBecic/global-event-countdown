@@ -1,55 +1,104 @@
 === Global Event Countdown ===
-Contributors:      The WordPress Contributors
-Tags:              block
-Tested up to:      6.1
-Stable tag:        0.1.0
-License:           GPL-2.0-or-later
-License URI:       https://www.gnu.org/licenses/gpl-2.0.html
+Contributors:       YourGitHubUsername
+Tags:               block, countdown, waitlist, event, marketing, lead-generation
+Tested up to:       6.4
+Stable tag:         1.0.0
+Requires at least:  6.1
+Requires PHP:       7.4
+License:            GPL-2.0-or-later
+License URI:        https://www.gnu.org/licenses/gpl-2.0.html
 
-Example block scaffolded with Create Block tool.
+A smart, all-in-one Event Countdown block with an integrated email waitlist, attendee limits, scarcity logic, and CSV data export.
 
 == Description ==
 
-This is the long description. No limit, and you can use Markdown (as well as in the following sections).
+Global Event Countdown is more than just a timer—it is a complete Pre-Launch Marketing Tool. It allows you to display a live countdown to a specific date while simultaneously capturing leads via a built-in waitlist form.
 
-For backwards compatibility, if this section is missing, the full length of the short description will be used, and
-Markdown parsed.
+Unlike standard blocks, this plugin handles the entire lifecycle of an event launch: capturing emails, managing capacity ("Sold Out" logic), sending confirmation emails with QR codes, and managing your subscriber data directly from the WordPress Editor.
+
+Key Features:
+
+⏱️ Live Countdown Timer: accurate day/hour/minute/second countdown to your target date.
+
+📝 Integrated Waitlist Form: Captures Name and Email. Optional toggles to collect Phone Numbers and require Terms & Conditions.
+
+📉 Smart Scarcity Logic: Set a "Max Attendees" limit. The block automatically displays "Spots Left" and switches to a "SOLD OUT" state when full.
+
+🧠 User Persistence: Remembers users who have already signed up and shows them a "Welcome Back" message instead of the form.
+
+📩 Automated Emails: Sends an HTML confirmation email to subscribers immediately upon signup, including a unique QR Code badge.
+
+📂 Data Management: View your subscriber list directly in the Block Editor sidebar and Export to CSV with one click.
+
+🎨 Full Customization: Native Gutenberg support for Background colors, Text colors, Typography, Borders, and Spacing.
+
+🛡️ Spam Protection: Built-in Honeypot protection to prevent bot signups.
 
 == Installation ==
 
-This section describes how to install the plugin and get it working.
+Method 1: Production (Zip)
 
-e.g.
+Download the plugin .zip file.
 
-1. Upload the plugin files to the `/wp-content/plugins/global-event-countdown` directory, or install the plugin through the WordPress plugins screen directly.
-1. Activate the plugin through the 'Plugins' screen in WordPress
+Go to your WordPress Dashboard -> Plugins -> Add New.
 
+Upload the zip file and click "Activate".
+
+Method 2: Development (From GitHub)
+If you cloned this repository from GitHub, you must build the assets:
+
+Navigate to the plugin directory in your terminal:
+cd wp-content/plugins/global-event-countdown
+
+Install dependencies:
+npm install
+
+Build the files:
+npm run build (for production) or npm start (for development watching).
+
+== How to Use ==
+
+Add the Block: Open a Post or Page and search for "Global Event Countdown" or type /countdown.
+
+Set the Date: In the sidebar (Inspector Controls), pick your Target Date & Time.
+
+Configure Waitlist:
+
+Toggle "Show Waitlist Form".
+
+Set "Max Attendees" (e.g., 50) to enable the "Spots Left" counter.
+
+Toggle "Collect Phone Number" or "Require Terms" if needed.
+
+Customize Emails: Use the "Email Settings" panel to customize the Subject and Message sent to users.
+
+Export Data: To get your leads, open the "Waitlist Subscribers" panel in the sidebar and click "Export CSV".
 
 == Frequently Asked Questions ==
 
-= A question that someone might have =
+= Where is the subscriber data stored? =
+Data is stored securely in your WordPress database as a custom post type (waitlist_subscriber). This ensures data ownership and privacy.
 
-An answer to that question.
+= Does the QR code work for check-ins? =
+Currently, the QR code encodes the user's Name. It acts as a visual badge for the email confirmation.
 
-= What about foo bar? =
-
-Answer to foo bar dilemma.
+= Can I style the block? =
+Yes! The block supports standard Gutenberg design tools. You can change the background color, text color, border radius, and padding directly in the editor.
 
 == Screenshots ==
 
-1. This screen shot description corresponds to screenshot-1.(png|jpg|jpeg|gif). Note that the screenshot is taken from
-the /assets directory or the directory that contains the stable readme.txt (tags or trunk). Screenshots in the /assets
-directory take precedence. For example, `/assets/screenshot-1.png` would win over `/tags/4.3/screenshot-1.png`
-(or jpg, jpeg, gif).
-2. This is the second screen shot
+Frontend View: The countdown timer with the active waitlist form.
+
+Editor Settings: The sidebar showing Date Picker, Max Attendees, and Email Configuration.
+
+Sold Out State: How the block looks when the attendee limit is reached.
+
+Email Badge: The confirmation email containing the user's unique QR code.
 
 == Changelog ==
 
-= 0.1.0 =
-* Release
+= 1.0.0 =
 
-== Arbitrary section ==
+Initial Release.
 
-You may provide arbitrary sections, in the same format as the ones above. This may be of use for extremely complicated
-plugins where more information needs to be conveyed that doesn't fit into the categories of "description" or
-"installation." Arbitrary sections will be shown below the built-in sections outlined above.
+Added Countdown Timer, Waitlist Form, CSV Export, and Email Notifications.
