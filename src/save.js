@@ -32,9 +32,7 @@ export default function save({ attributes }) {
                     <div className="signup-form-wrapper">
                          <h3>Join the Waitlist</h3>
                          
-                         {/* NEW: Spots Left Message (Hidden by default) */}
                          <div className="spots-left-message" style={{display: 'none'}}>
-                            {/* JS will inject text here, e.g. "🔥 Only 5 spots left!" */}
                          </div>
 
                          <form className="wp-block-global-event-countdown-form">

@@ -45,7 +45,6 @@
                 text-align: center;
             }
 
-            /* NEW: Spots Left Styles */
             .spots-left-message {
                 text-align: center;
                 margin-bottom: 15px;
@@ -59,7 +58,6 @@
                 width: 100%;
                 box-sizing: border-box;
 
-                /* Urgent State */
                 &.is-low-stock {
                     color: #d63638;
                     background: #fbeaea;
@@ -70,7 +68,6 @@
             .form-group {
                 margin-bottom: 12px;
 
-                /* FIX: Target ONLY text-based inputs for full width */
                 input[type="text"],
                 input[type="email"],
                 input[type="tel"] {
@@ -83,7 +80,6 @@
                 }
             }
 
-            /* FIX: Specific Styles for Checkbox Group */
             .checkbox-group {
                 display: flex;
                 align-items: flex-start; 
@@ -124,7 +120,6 @@
             }
         }
         
-        /* Messages */
         .signup-form-success,
         .sold-out-message,
         .welcome-back-message {
